@@ -30,7 +30,7 @@ krilla       = "0.7.0"
 kurbo        = "0.13.0"
 parley       = { version = "0.8.0", default-features = false, features = ["std"] }
 peniko       = "0.6.0"
-skrifa       = "0.42.0"
+skrifa       = "0.44.0"
 thiserror    = "2.0.18"
 url          = "2.5.8"
 
